@@ -1,26 +1,23 @@
+
 {
   "versionName": "1.6",
   "versionCode": 6,
-  "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.6/app-release.apk",
+  "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.7/app-release.apk",
   "mandatoryUpdate": false,
-  "releaseNotes": "🚀 Update System
-- Added remote Mandatory/Optional Update control.
+  "releaseNotes": "## 🚀 Features
+- Advanced APK Library with search, sorting and bulk delete.
+- Live download speed, progress and cancellation.
 
-⚡ Performance
-- Improved APK detection and storage synchronization.
-- Reduced unnecessary downloads.
+## 🎨 Improvements
+- Redesigned Settings with Auto / Light / Dark modes.
+- Improved update dialogs and UI.
 
-🛠️ Bug Fixes
-- Fixed APK detection across refreshes, pagination and app data changes.
-- Improved real-time download status updates.
+## ⚡ Performance
+- R8 Full Mode optimization for smaller APK size and faster startup.
 
-✨ Improvements
-- Existing APKs now show Install instead of Download.
-- Preserved download progress and non-APK Open behavior.
-
-━━━━━━━━━━━━━━━━
-
-Built by Subham (Tombytee) 🇮🇳
+━━━━━━━━━━━━━━━━━━━━
+**Built by Subham (Tombytee) 🇮🇳**
 
 Pakistan, Get Your Shit Together, You Absolute Fucking Circus! 🇵🇰🤡"
 }
+
