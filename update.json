@@ -3,7 +3,7 @@
   "versionName": "1.7",
   "versionCode": 7,
   "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.7/app-release.apk",
-  "mandatoryUpdate": false,
+  "mandatoryUpdate": true,
   "releaseNotes": "## 🚀 Features
 - Advanced APK Library with search, sorting and bulk delete.
 - Live download speed, progress and cancellation.
