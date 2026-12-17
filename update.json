@@ -3,7 +3,7 @@
   "versionName": "1.8",
   "versionCode": 8,
   "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.8/ReleaseFetch.-.v1.7.apk",
-  "mandatoryUpdate": true,
+  "mandatoryUpdate": false,
   "releaseNotes": "- **In-Release Asset Filtering:** Filter multi-asset releases by filename, extension, or CPU ABI alongside platform chips.
 - **Release Quick Actions:** Copy formatted release notes to your clipboard in one tap or open the active release tag directly on GitHub.
 - **Download Retry & Section Cleanup:** Retry failed downloads directly inside the Downloads Manager and clear failed or non-APK completed lists in one tap.
