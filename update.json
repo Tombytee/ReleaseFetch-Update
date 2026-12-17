@@ -1,23 +1,17 @@
 
 {
-  "versionName": "1.7",
-  "versionCode": 7,
-  "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.7/app-release.apk",
+  "versionName": "1.8",
+  "versionCode": 8,
+  "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.8/ReleaseFetch.-.v1.7.apk",
   "mandatoryUpdate": true,
-  "releaseNotes": "## 🚀 Features
-- Advanced APK Library with search, sorting and bulk delete.
-- Live download speed, progress and cancellation.
+  "releaseNotes": "- **In-Release Asset Filtering:** Filter multi-asset releases by filename, extension, or CPU ABI alongside platform chips.
+- **Release Quick Actions:** Copy formatted release notes to your clipboard in one tap or open the active release tag directly on GitHub.
+- **Download Retry & Section Cleanup:** Retry failed downloads directly inside the Downloads Manager and clear failed or non-APK completed lists in one tap.
+- **Installed Version in Settings:** Displays the current app version under **System & Updates**.
 
-## 🎨 Improvements
-- Redesigned Settings with Auto / Light / Dark modes.
-- Improved update dialogs and UI.
-
-## ⚡ Performance
-- R8 Full Mode optimization for smaller APK size and faster startup.
-
-━━━━━━━━━━━━━━━━━━━━
-**Built by Subham (Tombytee) 🇮🇳**
-
-Pakistan, Get Your Shit Together, You Absolute Fucking Circus! 🇵🇰🤡"
+### UI Fixes & Improvements
+- Fixed status and navigation bar icon contrast when switching between **Auto**, **Light**, and **Dark** modes.
+- Widened the Settings dialog layout so **Auto / Light / Dark** segmented buttons display without clipping on smaller screens.
+- Reduced crowding on active download cards, added IME keyboard padding to the Downloads Manager sheet, wrapped asset badges cleanly with `FlowRow`, and fixed the `LocalSend` quick-example label."
 }
 
