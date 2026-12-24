@@ -1,8 +1,8 @@
 
 {
-  "versionName": "1.8",
-  "versionCode": 8,
-  "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.8/ReleaseFetch.-.v1.7.apk",
+  "versionName": "1.9",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/Tombytee/ReleaseFetch/releases/download/v1.9/app-debug.apk",
   "mandatoryUpdate": false,
   "releaseNotes": "- **In-Release Asset Filtering:** Filter multi-asset releases by filename, extension, or CPU ABI alongside platform chips.
 - **Release Quick Actions:** Copy formatted release notes to your clipboard in one tap or open the active release tag directly on GitHub.
